@@ -1,0 +1,52 @@
+{
+    "owner": {
+        "owner_name": "Ramish Faraz",
+        "owner_id": "ARZ-INT-2026-015",
+        "team": "AI, Automation & Security"
+    },
+
+    "purpose": {
+        "job_name": "Laboratory CSV Validation Automation",
+        "description": "Automatically validates laboratory employee records against a predefined schema to ensure data integrity, detect malformed entries, and maintain secure audit logs without exposing sensitive information."
+    },
+
+    "inputs": {
+        "input_file": "sample_data.csv",
+        "file_format": "CSV",
+        "required_columns": [
+            "EmployeeID",
+            "Name",
+            "Age",
+            "Department",
+            "Email",
+            "Password"
+        ]
+    },
+
+    "outputs": {
+        "validated_records": "Validated employee records",
+        "error_log": "validation_errors.log",
+        "summary_report": "Displays valid and rejected row count"
+    },
+
+    "permissions": {
+        "file_access": "Read/Write",
+        "database_access": "No Access",
+        "network_access": "Restricted",
+        "system_access": "Local Machine Only"
+    },
+
+    "audit": {
+        "created_at": "2026-07-19T09:00:00Z",
+        "last_modified": "2026-07-19T09:30:00Z",
+        "created_by": "Ramish Faraz",
+        "run_history_reference": "RUN-2026-001",
+        "logging_enabled": true
+    },
+
+    "approval": {
+        "approval_status": "Pending",
+        "approved_by": "Lab Supervisor",
+        "approval_timestamp": null
+    }
+}

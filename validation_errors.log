@@ -1,0 +1,3 @@
+2026-07-19 09:23:44,744 - ERROR - Row 3: Invalid data type in field 'Age'.
+2026-07-19 09:23:44,746 - ERROR - Row 4: Missing value in field 'Name'.
+2026-07-19 09:23:44,748 - ERROR - Row 6: Missing value in field 'Department'.
